@@ -35,9 +35,12 @@ Estas fueron las consultas principales que hicimos:
 - "El Cloud-PT solo tiene 1 puerto Ethernet"
 - "No me sale la opción de Ethernet6"
 - "Sigue saliendo 0/5" (cuando el ping entre routers fallaba)
+- "Recomiéndanos cómo estructurar la Wiki sin que quede demasiado extensa y con los requerimientos que el profe dio explícitamente."
 ### 3. Cómo validamos las respuestas
  
 **Lo que hicimos.** Cada indicación que recibimos la probamos directamente en Packet Tracer y revisamos si había funcionado usando los comandos `show ip interface brief` y `ping`. No dimos nada por cierto sin comprobarlo.
+- Además del montaje, usamos la herramienta para organizar la documentación. Le pedimos que recopilara la información técnica del proyecto —direcciones, configuraciones, resultados de las pruebas— y que propusiera una estructura para la Wiki a partir de los requisitos del enunciado.
+- Todos los datos técnicos que aparecen en esta documentación —direcciones IP, resultados de los pings, tiempos de respuesta, valores de TTL— provienen de nuestro propio montaje y fueron verificados directamente en Packet Tracer. La herramienta ayudó a organizarlos y redactarlos, pero no los generó.
  
 **Respuestas que estaban mal.** Varias indicaciones de la IA resultaron incorrectas, y corregirlas fue parte importante de lo que aprendimos:
  
